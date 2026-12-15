@@ -1,0 +1,21 @@
+[serial]
+# port = "/dev/ttyUSB0"
+port = "COM3"
+baudrate = 115200
+timeout = 10
+
+[gpu]
+poll_interval = 500
+uuid = "GPU-00000000-0000-0000-0000-000000000000"
+
+[controller]
+interval = 500
+temp_target = 60
+temp_limit_initial = 512
+scaling_cap = 8
+calibration_duration = 7
+full_speed_threshold = 0.95
+
+[display]
+refresh_rate = 1000
+history_length = 30

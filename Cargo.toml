@@ -1,0 +1,37 @@
+[package]
+name = "fan-driver"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+nvml-wrapper = "0.12.0"
+rgb = "0.8.52"
+textplots = "0.8.7"
+tokio-serial = "5.4.5"
+log = "0.4.29"
+crossterm = "0.29.0"
+
+[dependencies.anyhow]
+version = "1.0.101"
+features = ["backtrace"]
+
+[dependencies.serde]
+version = "1.0.228"
+features = ["derive"]
+
+[dependencies.serde_with]
+version = "3.16.1"
+default-features = false
+features = ["macros"]
+
+[dependencies.tokio]
+version = "1.49.0"
+features = ["full"]
+
+[dependencies.tokio-util]
+version = "0.7.13"
+
+[dependencies.toml]
+version = "1.0.3"
+default-features = false
+features = ["parse", "serde"]
